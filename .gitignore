@@ -1,0 +1,7 @@
+.evn
+env/
+venv/
+config.py
+__pycache__/
+.vscode/
+*.pyc
